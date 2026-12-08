@@ -4,7 +4,7 @@ Minimal vulnerable code, exploit tests, and fixes for common smart contract bugs
 
 ## Structure
 
-- `src/<Class>/`: vulnerable and fixed contracts
+- `src/<Class>/`: vulnerable contracts
 - `test/<Class>/`: exploit tests
 
 ## Classes
